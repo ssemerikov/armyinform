@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk-UA" xml:lang="uk-UA">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Перегляд ФЕМІНІТИВИ В УКРАЇНСЬКІЙ МОВІ ЯК ВІДОБРАЖЕННЯ СУСПІЛЬНИХ ВИКЛИКІВ СЬОГОДЕННЯ</title>
+
+	
+<meta name="generator" content="Open Journal Systems 3.3.0.13">
+<style>
+  html[lang="en-US"] .pkp_site_name_wrapper {
+  background: #4d651d url(/philology-eng.png) center top no-repeat !important;
+      height: 235px !important;
+  }
+  .pkp_site_name_wrapper {
+  background: #4d651d url(/philology.png) center top no-repeat;
+      height: 235px !important;
+  }
+  .pkp_navigation_primary_row {
+      background: #49039e;
+      padding: 0 10px;
+  }
+  header {
+  width: 1160px;
+      margin: 0 auto;
+  }
+   .pkp_screen_reader, .pkp_site_name {
+  display:none !important;
+  }
+  .pkp_head_wrapper {
+  background: #ffffff;
+  padding-top: 0 !important;
+  }
+  .pkp_site_nav_menu {
+      width: 1160px !important;
+      margin: 0 auto;
+  }
+  .pkp_structure_head {
+  border: 0 !important;
+  }
+  .pkp_head_wrapper {
+      padding-top: 0!important;
+  }
+  </style>
+	<link rel="stylesheet" href="https://journals.cusu.in.ua/index.php/philology/$$$call$$$/page/page/css?name=stylesheet" type="text/css" /><link rel="stylesheet" href="https://journals.cusu.in.ua/index.php/philology/$$$call$$$/page/page/css?name=font" type="text/css" /><link rel="stylesheet" href="https://journals.cusu.in.ua/lib/pkp/styles/fontawesome/fontawesome.css?v=3.3.0.13" type="text/css" />
+	<script src="https://journals.cusu.in.ua/lib/pkp/lib/vendor/components/jquery/jquery.min.js?v=3.3.0.13" type="text/javascript"></script><script src="https://journals.cusu.in.ua/lib/pkp/lib/vendor/components/jqueryui/jquery-ui.min.js?v=3.3.0.13" type="text/javascript"></script><script src="https://journals.cusu.in.ua/plugins/themes/default/js/lib/popper/popper.js?v=3.3.0.13" type="text/javascript"></script><script src="https://journals.cusu.in.ua/plugins/themes/default/js/lib/bootstrap/util.js?v=3.3.0.13" type="text/javascript"></script><script src="https://journals.cusu.in.ua/plugins/themes/default/js/lib/bootstrap/dropdown.js?v=3.3.0.13" type="text/javascript"></script><script src="https://journals.cusu.in.ua/plugins/themes/default/js/main.js?v=3.3.0.13" type="text/javascript"></script>
+</head>
+<body class="pkp_page_article pkp_op_view">
+
+		<header class="header_view">
+
+		<a href="https://journals.cusu.in.ua/index.php/philology/article/view/276" class="return">
+			<span class="pkp_screen_reader">
+									Повернутися до подробиць статті
+							</span>
+		</a>
+
+		<a href="https://journals.cusu.in.ua/index.php/philology/article/view/276" class="title">
+			ФЕМІНІТИВИ В УКРАЇНСЬКІЙ МОВІ ЯК ВІДОБРАЖЕННЯ СУСПІЛЬНИХ ВИКЛИКІВ СЬОГОДЕННЯ
+		</a>
+
+		<a href="https://journals.cusu.in.ua/index.php/philology/article/download/276/259/519" class="download" download>
+			<span class="label">
+				Завантажити
+			</span>
+			<span class="pkp_screen_reader">
+				Завантажити PDF
+			</span>
+		</a>
+
+	</header>
+
+	<script type="text/javascript">
+		// Creating iframe's src in JS instead of Smarty so that EZProxy-using sites can find our domain in $pdfUrl and do their rewrites on it.
+		$(document).ready(function() {
+			var urlBase = "https://journals.cusu.in.ua/plugins/generic/pdfJsViewer/pdf.js/web/viewer.html?file=";
+			var pdfUrl = "https:\/\/journals.cusu.in.ua\/index.php\/philology\/article\/download\/276\/259\/519";
+			$("#pdfCanvasContainer > iframe").attr("src", urlBase + encodeURIComponent(pdfUrl));
+		});
+	</script>
+
+	<div id="pdfCanvasContainer" class="galley_view">
+				<iframe src="" width="100%" height="100%" style="min-height: 500px;" title="##submission.representationOfTitle##" allowfullscreen webkitallowfullscreen></iframe>
+	</div>
+	
+</body>
+</html>

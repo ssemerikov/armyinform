@@ -1,0 +1,104 @@
+командирка             fem  head= 0 equiv= 1
+командир               masc head= 3 equiv= 9
+заступниця             fem  head= 4 equiv= 6
+заступник              masc head= 5 equiv=12
+начальниця             fem  head= 3 equiv= 5
+начальник              masc head= 2 equiv=11
+керівниця              fem  head= 2 equiv= 4
+керівник               masc head= 1 equiv=10
+працівниця             fem  head= 2 equiv= 4
+працівник              masc head= 5 equiv=10
+стажистка              fem  head= 0 equiv= 3
+стажист                masc head= 0 equiv= 5
+військовослужбовиця    fem  head= 1 equiv= 1
+військовослужбовець    masc head= 0 equiv= 1
+воїнка                 fem  head= 1 equiv= 1
+воїн                   masc head= 2 equiv= 8
+бійчиня                fem  head= 1 equiv= 1
+боєць                  masc head= 6 equiv= 9
+захисниця              fem  head= 2 equiv= 3
+захисник               masc head= 3 equiv= 7
+снайперка              fem  head= 0 equiv= 0
+снайпер                masc head= 0 equiv= 1
+медикиня               fem  head= 0 equiv= 1
+медик                  masc head= 4 equiv= 2
+парамедикиня           fem  head= 0 equiv= 1
+парамедик              masc head= 0 equiv= 1
+санітарка              fem  head= 1 equiv= 2
+санітар                masc head= 2 equiv= 4
+водійка                fem  head= 1 equiv= 1
+водій                  masc head= 2 equiv= 4
+механікиня             fem  head= 1 equiv= 0
+механік                masc head= 3 equiv= 5
+операторка             fem  head= 0 equiv= 1
+оператор               masc head= 2 equiv= 4
+льотчиця               fem  head= 1 equiv= 1
+льотчик                masc head= 0 equiv= 2
+розвідниця             fem  head= 2 equiv= 3
+розвідник              masc head= 0 equiv= 4
+аеророзвідниця         fem  head= 1 equiv= 1
+аеророзвідник          masc head= 0 equiv= 1
+саперка                fem  head= 0 equiv= 1
+сапер                  masc head= 2 equiv= 1
+інструкторка           fem  head= 1 equiv= 1
+інструктор             masc head= 3 equiv= 7
+стрільчиня             fem  head= 1 equiv= 1
+стрілець               masc head= 6 equiv=14
+кулеметниця            fem  head= 1 equiv= 2
+кулеметник             masc head= 1 equiv= 4
+гранатометниця         fem  head= 0 equiv= 0
+гранатометник          masc head= 0 equiv= 1
+артилеристка           fem  head= 0 equiv= 1
+артилерист             masc head= 3 equiv= 4
+танкістка              fem  head= 1 equiv= 0
+танкіст                masc head= 0 equiv= 1
+десантниця             fem  head= 1 equiv= 0
+десантник              masc head= 0 equiv= 1
+штурмовичка            fem  head= 0 equiv= 0
+штурмовик              masc head= 0 equiv= 1
+прикордонниця          fem  head= 1 equiv= 0
+прикордонник           masc head= 1 equiv= 3
+добровольчиня          fem  head= 0 equiv= 0
+доброволець            masc head= 2 equiv= 8
+ветеранка              fem  head= 0 equiv= 0
+ветеран                masc head= 2 equiv= 2
+психологиня            fem  head= 0 equiv= 1
+психолог               masc head= 1 equiv= 2
+капеланка              fem  head= 0 equiv= 0
+капелан                masc head= 0 equiv= 1
+радистка               fem  head= 0 equiv= 0
+радист                 masc head= 0 equiv= 1
+фельдшерка             fem  head= 1 equiv= 3
+фельдшер               masc head= 2 equiv= 2
+лікарка                fem  head= 3 equiv= 6
+лікар                  masc head= 3 equiv=10
+кухарка                fem  head= 2 equiv= 5
+кухар                  masc head= 3 equiv=12
+офіцерка               fem  head= 1 equiv= 1
+офіцер                 masc head= 3 equiv= 8
+солдатка               fem  head= 0 equiv= 3
+солдат                 masc head= 3 equiv= 8
+матроска               fem  head= 0 equiv= 0
+матрос                 masc head= 3 equiv= 5
+сержантка              fem  head= 0 equiv= 0
+сержант                masc head= 3 equiv= 3
+старшинка              fem  head= 0 equiv= 0
+старшина               masc head= 6 equiv=14
+прапорщиця             fem  head= 1 equiv= 1
+прапорщик              masc head= 1 equiv= 4
+лейтенантка            fem  head= 0 equiv= 1
+лейтенант              masc head= 0 equiv= 3
+капітанка              fem  head= 1 equiv= 1
+капітан                masc head= 3 equiv= 8
+майорка                fem  head= 0 equiv= 0
+майор                  masc head= 4 equiv= 5
+підполковниця          fem  head= 1 equiv= 1
+підполковник           masc head= 2 equiv= 6
+полковниця             fem  head= 3 equiv= 3
+полковник              masc head= 4 equiv= 6
+генеральша             fem  head= 1 equiv= 4
+генерал                masc head= 3 equiv= 8
+курсантка              fem  head= 1 equiv= 0
+курсант                masc head= 1 equiv= 3
+
+written data/dictionary_attestations.csv

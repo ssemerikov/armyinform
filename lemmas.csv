@@ -1,0 +1,53 @@
+masc,fem,category,note
+командир,командирка,position,
+заступник,заступниця,position,cited in Order §2 as a masculine-generic example
+начальник,начальниця,position,
+керівник,керівниця,position,cited in Order §2
+працівник,працівниця,position,cited in Order §2
+стажист,стажистка,position,cited in Order §2
+військовослужбовець,військовослужбовиця,position,
+воїн,воїнка,position,"Order §2 quotes ""воїн - завжди чоловік"" as language sexism"
+боєць,бійчиня,position,
+захисник,захисниця,position,
+снайпер,снайперка,position,
+медик,медикиня,position,
+парамедик,парамедикиня,position,
+санітар,санітарка,position,санітарка also frequent in civilian medical usage
+водій,водійка,position,
+механік,механікиня,position,
+оператор,операторка,position,
+льотчик,льотчиця,position,
+розвідник,розвідниця,position,
+аеророзвідник,аеророзвідниця,position,
+сапер,саперка,position,
+інструктор,інструкторка,position,
+стрілець,стрільчиня,position,
+кулеметник,кулеметниця,position,
+гранатометник,гранатометниця,position,
+артилерист,артилеристка,position,
+танкіст,танкістка,position,
+десантник,десантниця,position,
+штурмовик,штурмовичка,position,штурмовик also denotes a ground-attack aircraft
+прикордонник,прикордонниця,position,
+доброволець,добровольчиня,position,
+ветеран,ветеранка,position,
+психолог,психологиня,position,
+капелан,капеланка,position,
+радист,радистка,position,
+фельдшер,фельдшерка,position,
+лікар,лікарка,position,
+кухар,кухарка,position,
+офіцер,офіцерка,position,officer is a rank category rather than a single rank
+солдат,солдатка,rank,солдатка historically denoted a soldier's wife
+матрос,матроска,rank,матроска also denotes a sailor-style blouse
+сержант,сержантка,rank,
+старшина,старшинка,rank,feminine form marginal
+прапорщик,прапорщиця,rank,rank abolished 2020 but still in circulation
+лейтенант,лейтенантка,rank,
+капітан,капітанка,rank,
+майор,майорка,rank,
+підполковник,підполковниця,rank,
+полковник,полковниця,rank,
+генерал,генеральша,rank,генеральша is pejorative/wife-denoting; treated as unattested feminine
+курсант,курсантка,rank,cadet status rather than rank proper
+пілот,пілотка,EXCLUDE,пілотка is the garrison cap — homograph makes this pair unusable
